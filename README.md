@@ -261,6 +261,7 @@ simulation/
 
 ## Simulation Workflow
 
+```
 CSV datasets
     ↓
 Scenario Manager
@@ -274,3 +275,4 @@ UUV Controllers
 Phase-2 Planner
     ↓
 JSON outputs + plots + animations
+``` 
