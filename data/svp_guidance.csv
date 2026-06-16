@@ -1,0 +1,5 @@
+svp_id,favorable_depth_min_m,favorable_depth_max_m,adjacent_penalty_dB,outside_penalty_dB,interpretation
+S1_WEAK_GRADIENT_HORMUZ,30,60,4,8,Weak gradient. Best results usually when receiver depth stays near target depth in mid-shallow layer.
+S2_SURFACE_DUCT_HORMUZ,10,25,4,8,Surface duct. Best results usually when receiver remains inside shallow duct.
+S3_STRONG_THERMOCLINE_MAKASSAR,100,140,4,8,Strong thermocline. Best results usually below thermocline and closer to target depth.
+S4_DEEP_MINIMUM_MAKASSAR,80,120,4,8,Deep minimum. Best results usually around deep-minimum receiver depths.

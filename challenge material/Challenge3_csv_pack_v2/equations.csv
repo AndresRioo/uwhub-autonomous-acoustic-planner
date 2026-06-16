@@ -1,0 +1,9 @@
+term,definition
+DetectionMargin_dB,DM = target_SL_dB - TL_dB - NL_dB + AG_dB - DT_dB
+Noise_dB,NL_dB = NL_env_dB + self_noise_a_dB + self_noise_b_dB_per_mps2 * v_mps^2
+Range_km,R_km = sqrt((x_t - x_u)^2 + (y_t - y_u)^2 + ((z_t - z_u)/1000)^2)
+TransmissionLoss_dB,"TL_dB = 20*log10(max(R_m,1)) + alpha_dB_per_km * R_km + P_svp_dB + P_bathy_dB"
+SVP_penalty_dB,0 dB inside favorable depth band; adjacent_penalty_dB if receiver depth is within 20 m of that band; outside_penalty_dB otherwise
+Bathymetry_penalty_dB,"Bottom clearance = water_depth_along_path - max(z_u, z_t). P_bathy = 0 dB if clearance >= 80 m; 3 dB if 40-79 m; 6 dB if < 40 m"
+Suggested_step_score,score_t = DM - 0.8*R_km - 1.5*(v_mps - 0.5)^2 - 0.03*abs(delta_depth_m) - 0.01*abs(delta_heading_deg)
+First_detection,First detection occurs when DM >= 0 for one decision step

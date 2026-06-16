@@ -1,0 +1,2 @@
+uuv_id,speed_min_mps,speed_max_mps,depth_min_m,depth_max_m,max_depth_rate_mps,max_turn_rate_degps,quiet_speed_ref_mps
+UUV_REF,0.3,2.5,10,180,0.25,3.0,0.5

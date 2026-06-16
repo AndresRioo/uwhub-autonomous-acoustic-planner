@@ -1,0 +1,8 @@
+parameter,value
+first_detection_rule,Detection declared when DetectionMargin >= 0 for one decision step
+phase1_rule,In Phase 1 the UUV keeps x and y fixed and may change depth only
+phase2_rule,"After first detection the UUV may change course, speed and depth"
+mission_time_s,1800
+decision_step_s,60
+phase1_max_time_s,600
+objective_guidance,Maximize time in contact and post-detection detection margin while minimizing target range and maneuver cost

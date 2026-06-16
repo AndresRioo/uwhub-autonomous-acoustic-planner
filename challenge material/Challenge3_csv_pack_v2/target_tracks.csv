@@ -1,0 +1,5 @@
+track_id,bathymetry_id,target_x0_km,target_y0_km,target_heading_deg,target_speed_mps,target_depth_m,notes
+T1_HORMUZ_EASTBOUND_500,B1_HORMUZ_TRANSECT,-20,0,90,4.0,40,Target depth fixed. Eastbound shallow track.
+T2_HORMUZ_SOUTHEAST_15K,B1_HORMUZ_TRANSECT,-15,8,120,3.5,25,Target depth fixed. Southeast track in shallow ducting case.
+T3_MAKASSAR_NORTHBOUND_500,B2_MAKASSAR_TRANSECT,10,-10,0,4.5,120,Target depth fixed. Northbound deep-channel track.
+T4_MAKASSAR_NORTHEAST_15K,B2_MAKASSAR_TRANSECT,-25,-35,45,3.8,80,Target depth fixed. Northeast deep-minimum case.

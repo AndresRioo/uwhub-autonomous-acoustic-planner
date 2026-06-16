@@ -1,0 +1,5 @@
+scenario_id,scenario_name,bathymetry_id,svp_id,band_id,track_id,uuv_x0_km,uuv_y0_km,uuv_depth0_m,uuv_speed0_mps,uuv_heading0_deg,area_of_interest,mission_time_s,decision_step_s,phase1_max_time_s
+SC1,Hormuz-like / LF / weak gradient,B1_HORMUZ_TRANSECT,S1_WEAK_GRADIENT_HORMUZ,LF500,T1_HORMUZ_EASTBOUND_500,0,-2,40,1.2,90,Shallow variable transect with moderate target depth,1800,60,600
+SC2,Hormuz-like / HF / surface duct,B1_HORMUZ_TRANSECT,S2_SURFACE_DUCT_HORMUZ,HF15000,T2_HORMUZ_SOUTHEAST_15K,1,3,25,1.0,110,Shallow ducting case with strong range penalty at high frequency,1800,60,600
+SC3,Makassar-like / LF / strong thermocline,B2_MAKASSAR_TRANSECT,S3_STRONG_THERMOCLINE_MAKASSAR,LF500,T3_MAKASSAR_NORTHBOUND_500,10,-35,60,1.3,0,Deep channel with target initially below thermocline,1800,60,600
+SC4,Makassar-like / HF / deep minimum,B2_MAKASSAR_TRANSECT,S4_DEEP_MINIMUM_MAKASSAR,HF15000,T4_MAKASSAR_NORTHEAST_15K,-18,-28,110,1.1,45,Deeper case with strong depth sensitivity and high-frequency attenuation,1800,60,600

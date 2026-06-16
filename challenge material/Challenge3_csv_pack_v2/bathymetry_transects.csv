@@ -1,0 +1,13 @@
+bathymetry_id,description,distance_km,water_depth_m
+B1_HORMUZ_TRANSECT,Hormuz-like variable shallow transect,0,65
+B1_HORMUZ_TRANSECT,Hormuz-like variable shallow transect,10,85
+B1_HORMUZ_TRANSECT,Hormuz-like variable shallow transect,20,60
+B1_HORMUZ_TRANSECT,Hormuz-like variable shallow transect,30,95
+B1_HORMUZ_TRANSECT,Hormuz-like variable shallow transect,40,70
+B1_HORMUZ_TRANSECT,Hormuz-like variable shallow transect,50,110
+B2_MAKASSAR_TRANSECT,Makassar-like deep channel transect,0,300
+B2_MAKASSAR_TRANSECT,Makassar-like deep channel transect,20,450
+B2_MAKASSAR_TRANSECT,Makassar-like deep channel transect,40,650
+B2_MAKASSAR_TRANSECT,Makassar-like deep channel transect,60,900
+B2_MAKASSAR_TRANSECT,Makassar-like deep channel transect,80,780
+B2_MAKASSAR_TRANSECT,Makassar-like deep channel transect,100,520
